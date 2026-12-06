@@ -1,0 +1,204 @@
+{
+  "title": "Physical AI operating-access forecast ledger",
+  "version": "1.0",
+  "recorded_date": "2026-12-05",
+  "public_publication_date": "2026-12-06",
+  "forecasts": [
+    {
+      "forecast_id": "OA1",
+      "recorded_date": "2026-12-05",
+      "version": "1.0",
+      "record_status": "First public forecast edition; amendment history predates publication.",
+      "public_publication_date": "2026-12-06",
+      "title": "Physical AI and the Price of Operating Access",
+      "probability": 0.15,
+      "confidence_basis": "Subjective unconditional probability of separate cash compensation and its public confirmation. Not a probability of private operator compensation and not estimated from procurement notices. A miss provides little evidence about the competing economic mechanisms.",
+      "observation_start": "2026-12-06T00:00:00Z",
+      "deadline": "2027-12-31T23:59:00Z",
+      "forecast": "GXO or Apptronik will publicly confirm that GXO has received or earned a nonzero, separate cash fee or royalty from Apptronik for rights to reuse GXO-site interaction data or evaluation results beyond providing robot services to GXO.",
+      "qualifying_sources": [
+        "GXO 10-K or other regulatory filing",
+        "Official earnings-call recording or transcript",
+        "Specific GXO or Apptronik company statement confirming the qualifying right and cash paid or earned",
+        "Publicly released operative agreement confirming cash paid or earned"
+      ],
+      "required_evidence": [
+        "Apptronik right to reuse GXO-site interaction data or evaluation results beyond providing robot services to GXO",
+        "GXO as beneficiary and Apptronik as payer",
+        "Separate nonzero cash fee or royalty paid or earned by GXO in exchange for the right; not an unused contingent royalty schedule"
+      ],
+      "exclusions": [
+        "Standalone repeat access to operating environments",
+        "Service credits, robot-service discounts or other noncash consideration",
+        "Unearned contingent royalty schedules",
+        "Letter of intent or prospective framework",
+        "Unpriced ownership or access clause",
+        "Generic property or equipment rental",
+        "Reimbursement of collection costs",
+        "Fees GXO pays Apptronik for robots, commissioning or validation"
+      ],
+      "redaction_rule": "No published contract or dollar amount is required. Amount-only redaction does not prevent a hit when the qualifying reuse right and separate nonzero cash paid or earned by GXO are explicit.",
+      "resolution": {
+        "hit": {
+          "outcome": 1,
+          "rule": "At least one qualifying public confirmation within the observation window.",
+          "brier_score": 0.7225
+        },
+        "miss": {
+          "outcome": 0,
+          "rule": "No qualifying public confirmation by the deadline, including confidentiality, cancellation or delay.",
+          "brier_score": 0.0225
+        }
+      },
+      "economic_interpretation": {
+        "hit": "Supports cash monetization of reusable data or evaluation results in this relationship; does not establish superior margins or sector-wide calibration dominance.",
+        "explicit_no_additional_operator_compensation": "Evidence for the ordinary-testing explanation for the agreement and rights disclosed.",
+        "miss_or_insufficient_disclosure": "An OA1 miss alone provides little evidence about economics. Assess OA2 and other disclosed treatment for matching rights and periods before concluding that private economics remain unknown.",
+        "brier_score": "A low score expected for nonoccurrence evaluates the probability forecast, not the structural economic hypothesis."
+      },
+      "baseline_source": "https://investors.gxo.com/news-releases/news-release-details/gxo-and-apptronik-expand-partnership-scale-humanoid-deployment",
+      "baseline_status": "LOI and prospective RaaS framework; separate operator compensation versus explicit bundling unresolved in the inspected announcement.",
+      "outcome": null,
+      "resolution_source": null,
+      "revision_date": "2026-12-05",
+      "paired_forecast_id": "OA2",
+      "source_editorial_version": "draft 0.6",
+      "publication_id": "SR-005",
+      "prepublication_amendments": [
+        {
+          "date": "2026-12-05",
+          "from_version": "draft 0.3",
+          "to_version": "draft 0.4",
+          "from_probability": 0.6,
+          "to_probability": 0.15,
+          "previous_record_sha256": "3b712400c0fc5f807b3482fe4297ae1d91e80fa4b2647c2723f737a0166bbc4d",
+          "changes": [
+            "Broaden qualifying source formats to specific earnings-call and 10-K confirmation without requiring public contract text or price amount.",
+            "Remove repeat-access route and all credit or discount consideration.",
+            "Require cash paid or earned for the qualifying reuse right; exclude unearned contingent schedules.",
+            "State asymmetric economic informativeness and recalculate Brier scores."
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "from_version": "draft 0.4",
+          "to_version": "draft 0.5",
+          "from_probability": 0.15,
+          "to_probability": 0.15,
+          "previous_record_sha256": "6d86358e559e0464200cd07c2bd7b91b1b6f9f128e2fbcfa14ef9e2130b2cfa9",
+          "changes": [
+            "Add separately scored OA2 for explicit uncompensated bundling. OA1 event, probability, deadline, qualifying sources and resolution rules are unchanged.",
+            "Clarify that an OA1 miss must be interpreted with other public evidence, including OA2, for matching rights and periods."
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "from_version": "draft 0.5",
+          "to_version": "draft 0.6",
+          "from_probability": 0.15,
+          "to_probability": 0.15,
+          "previous_record_sha256": "a2bf8fe2776822ade9b404710b650b833ca3ce5c0426d453416e78cc7b3362bb",
+          "changes": [
+            "OA2 probability revised from 35% to 10%; OA1 event, probability, deadline and scoring unchanged."
+          ]
+        }
+      ],
+      "chronology_rule": "The nominal observation window remains as recorded in private drafts. A disclosure preceding the first public release is baseline evidence and cannot be represented as a prospective public-forecast hit. Exact release timestamps are recorded separately."
+    },
+    {
+      "forecast_id": "OA2",
+      "recorded_date": "2026-12-05",
+      "version": "1.0",
+      "record_status": "First public forecast edition; amendment history predates publication.",
+      "public_publication_date": "2026-12-06",
+      "title": "Physical AI and the Price of Operating Access",
+      "probability": 0.1,
+      "confidence_basis": "Subjective marginal probability of explicit public confirmation. OA2 is lower than OA1 because it requires a particularly explicit statement of no additional consideration for the specified reuse right; generic RaaS language is insufficient. Neither forecast requires publication of a dollar amount. Not estimated from procurement notices.",
+      "observation_start": "2026-12-06T00:00:00Z",
+      "deadline": "2027-12-31T23:59:00Z",
+      "forecast": "GXO or Apptronik will publicly confirm that Apptronik rights to reuse GXO-site interaction data or evaluation results beyond providing robot services to GXO are included in the operative robots-as-a-service terms without additional cash or noncash compensation to GXO for those rights.",
+      "qualifying_sources": [
+        "GXO 10-K or other regulatory filing",
+        "Official earnings-call recording or transcript",
+        "Specific GXO or Apptronik company statement describing operative rights and compensation treatment",
+        "Publicly released operative agreement"
+      ],
+      "required_evidence": [
+        "The same beyond-service reuse rights in GXO-site interaction data or evaluation results covered by OA1",
+        "Explicit inclusion of those rights in the operative GXO-Apptronik RaaS arrangement",
+        "Express absence of additional cash or noncash consideration to GXO attributable to those rights"
+      ],
+      "exclusions": [
+        "Generic RaaS or bundled-pricing language without explicit rights and compensation treatment",
+        "General data policies not specific to the GXO-Apptronik arrangement",
+        "A royalty-free label alone",
+        "Unpriced ownership clauses or absence of a separate line item",
+        "Proposed terms or letters of intent",
+        "Data-linked credits, discounts or other noncash consideration: these are compensation, not uncompensated bundling"
+      ],
+      "resolution": {
+        "hit": {
+          "outcome": 1,
+          "rule": "At least one qualifying public confirmation within the observation window.",
+          "brier_score": 0.81
+        },
+        "miss": {
+          "outcome": 0,
+          "rule": "No qualifying public confirmation by the deadline, including silence, confidentiality, cancellation or delay.",
+          "brier_score": 0.01
+        }
+      },
+      "economic_interpretation": {
+        "hit": "Favors the ordinary-testing explanation for the rights, agreement and operative period expressly covered; does not establish sector-wide prevalence.",
+        "miss": "Does not establish operator monetization or resolve private economics.",
+        "company_evidence": "Specific company statements count as company-reported evidence, not independent verification."
+      },
+      "paired_forecast_id": "OA1",
+      "baseline_source": "https://investors.gxo.com/news-releases/news-release-details/gxo-and-apptronik-expand-partnership-scale-humanoid-deployment",
+      "baseline_status": "LOI and prospective RaaS framework; separate operator compensation versus explicit bundling unresolved in the inspected announcement.",
+      "outcome": null,
+      "resolution_source": null,
+      "revision_date": "2026-12-05",
+      "source_editorial_version": "draft 0.6",
+      "publication_id": "SR-005",
+      "prepublication_amendments": [
+        {
+          "date": "2026-12-05",
+          "from_version": "draft 0.5",
+          "to_version": "draft 0.6",
+          "from_probability": 0.35,
+          "to_probability": 0.1,
+          "previous_record_sha256": "03ebf88f6f81fe6e499be9049a6a7f0ac7c8dcd505fd50797e2a626d8f430fc1",
+          "changes": [
+            "Lower OA2 public-disclosure probability; retain event, source requirements and deadline.",
+            "Remove unsupported higher-disclosure rationale based on not publishing a dollar amount, which also applies to OA1.",
+            "Recompute Brier scores."
+          ]
+        }
+      ],
+      "chronology_rule": "The nominal observation window remains as recorded in private drafts. A disclosure preceding the first public release is baseline evidence and cannot be represented as a prospective public-forecast hit. Exact release timestamps are recorded separately."
+    }
+  ],
+  "pair_interpretation": {
+    "separately_scored": true,
+    "independent": false,
+    "exhaustive_alternatives": false,
+    "mutually_exclusive": false,
+    "both_hit": "Possible for different rights, operative periods or successive agreements. Compare economic implications only for matching rights and periods, and do not count the hits as independent votes.",
+    "both_miss": "May reflect silence or another disclosed treatment outside the two predicates. Do not infer private economics from scores alone.",
+    "credits_only": "Neither forecast hits, but the disclosure establishes noncash monetization; record it separately rather than calling it silence.",
+    "central_question": "Public evidence on the central economic question may remain silent through 2027."
+  },
+  "derived_probability_bounds": {
+    "neither_forecast_has_qualifying_hit": {
+      "lower": 0.75,
+      "upper": 0.85
+    },
+    "assumes_independence": false,
+    "interpretation": "Bounds concern the absence of qualifying forecast hits, not absence of substantive disclosure or private compensation. Noncash or other disclosed arrangements may satisfy neither forecast."
+  },
+  "publication_id": "SR-005",
+  "source_editorial_version": "draft 0.6",
+  "record_status": "First public edition; prepublication amendments below are private editorial history, not prior public forecasts.",
+  "chronology_rule": "The nominal observation window remains as recorded in private drafts. A disclosure preceding the first public release is baseline evidence and cannot be represented as a prospective public-forecast hit. Exact release timestamps are recorded separately."
+}

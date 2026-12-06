@@ -1,0 +1,49 @@
+{
+  "publication_id": "SR-005",
+  "version": "1.0",
+  "publication_date": "2026-12-06",
+  "timezone": "America/Vancouver",
+  "source_cutoff": "2026-12-05",
+  "approved_editorial_version": "0.6",
+  "previous_repository_commit": "d421d54d81ff1886e8f080f027fc57ac2993a38d",
+  "previous_production_deployment": "20854f4a-6ed2-45a1-a7a8-12e4bf6776fc",
+  "canonical_url": "https://soritesresearch.com/physical-ai-price-operating-access",
+  "files": [
+    {
+      "path": "sr-005-v1.0.md",
+      "sha256": "121bda0dbba78048a891e617d46be50be6c67dd2da85bdde14817927475499c1",
+      "bytes": 25933
+    },
+    {
+      "path": "sr-005-forecast-ledger-v1.0.json",
+      "sha256": "cebec517a9239d096f630399faa59fc83a4d4a4e0a3d25f50879452b74a3843e",
+      "bytes": 12627
+    },
+    {
+      "path": "sr-005-procurement-access-audit-v1.0.json",
+      "sha256": "b27d4d0b41878271f97295cb7b3978fc35d49cbf87a1a5f385a8354e9fe11fb2",
+      "bytes": 9302
+    },
+    {
+      "path": "sr-005-editorial-provenance-v1.0.json",
+      "sha256": "01bddf0df7064c6a840208b2ff4188440bf13b82be102f9ef4fbb4a71f92b468",
+      "bytes": 2222
+    },
+    {
+      "path": "physical-ai-price-operating-access.html",
+      "sha256": "d3e7773074ac4c5d137cd342b20282eeb43ff361ea7789449c33f6a710f803cf",
+      "bytes": 30090
+    },
+    {
+      "path": "physical-ai-price-operating-access-v1-0.html",
+      "sha256": "d3e7773074ac4c5d137cd342b20282eeb43ff361ea7789449c33f6a710f803cf",
+      "bytes": 30090
+    },
+    {
+      "path": "assets/styles-sr005-v10.css",
+      "sha256": "e976af0f01284ebc327f9e7e0c4ef5c9ff8eae81f65eeeaa5abaa652958aa955",
+      "bytes": 1107
+    }
+  ],
+  "self_hash_policy": "Manifest and publication record hashes are recorded in HASHES.txt; neither creates a circular self-reference."
+}
