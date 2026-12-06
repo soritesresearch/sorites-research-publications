@@ -1,0 +1,129 @@
+{
+  "publication_id": "SR-005",
+  "version": "1.0",
+  "audit_date": "2026-12-05",
+  "status": "Incomplete access audit; not a procurement prevalence baseline",
+  "summary": {
+    "uk_original_notice_texts_inspected": 2,
+    "uk_complete_specifications_inspected": 0,
+    "us_original_notice_candidates_identified": 5,
+    "us_complete_specifications_inspected": 0,
+    "fully_scorable_procurements": 0,
+    "qualifying_requirement_prevalence": null,
+    "interpretation": "Missing specifications are unscorable observations, not negative requirements findings. Planning notices and unverified leads must not be pooled as an eligible tender sample."
+  },
+  "research_decision": "Withdraw the three-buyer forecast. A complete, reproducible cohort with inspected specifications is required before estimating prevalence or changes. Requirement frequency would still not establish a capture-data price or return premium.",
+  "uk_original_notices": [
+    {
+      "notice_id": "2026/S 000-063765",
+      "buyer": "University of Huddersfield",
+      "buyer_reference": "FM2026-002",
+      "title": "Supply of Robot Cleaning at The University Of Huddersfield",
+      "publication_date": "2026-07-07",
+      "notice_type": "UK4: Tender notice - Procurement Act 2023",
+      "original_url": "https://www.find-tender.service.gov.uk/Notice/063765-2026",
+      "inspected_scope": "Notice description, reference, dates, budget, submission links, award criteria and authority details. No underlying quotation schedule or complete technical specification.",
+      "source_ready_paraphrase": "In July 2026, Huddersfield sought an autonomous cleaning fleet for a busy university estate, requiring safe and efficient operation amid changing pedestrian traffic and layouts. The notice establishes demand for robots operating around people; it does not establish that the buyer purchased captured interaction data.",
+      "complete_procurement_classification": "cannot_assess",
+      "specification_access_status": "Not retrieved in this audit. The original notice links to Delta eSourcing, but no specification was opened or downloaded."
+    },
+    {
+      "notice_id": "APR606533",
+      "buyer": "NHS Shared Business Services Limited",
+      "buyer_reference": "SBS10540",
+      "title": "Sustainable Transport and Infrastructure 2 (SBS10540)",
+      "publication_date": "2026-04-09",
+      "notice_type": "UK2 preliminary market engagement",
+      "original_url": "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=APR606533&catID=",
+      "inspected_scope": "Original notice identity, publication date, abstract and Full notice text > Scope > Lot 2b - Robotic Logistics. Relevant robotics paragraphs inspected; other transport lots are excluded from the robotics classification.",
+      "source_ready_paraphrase": "An April 2026 NHS SBS preliminary market-engagement notice proposed a robotic-logistics lot covering mobile robots, guided vehicles and robotic carts for moving healthcare supplies. It described integration, fleet management, monitoring and general safety requirements. It was a proposed framework scope, not an awarded encounter-data contract.",
+      "complete_procurement_classification": "cannot_assess",
+      "specification_access_status": "No documents listed on the inspected Sell2Wales notice. No complete specification, tender schedule or later framework procurement inspected."
+    }
+  ],
+  "us_unscorable_candidates": [
+    {
+      "ID": "36C25725Q0821",
+      "notice_id": "3fcb74bf8a4d441aa1bebc256ca5d93f",
+      "buyer": "Department of Veterans Affairs, Network Contracting Office 17; West Texas VA Health Care System",
+      "date": "2025-08-12",
+      "date_note": "Updated notice date; original notice identified as 2025-08-11. Metadata recovered from third-party notice mirrors, not verified in a readable official notice.",
+      "title": "7910--Autonomous Scrubber",
+      "URL": "https://sam.gov/opp/3fcb74bf8a4d441aa1bebc256ca5d93f/view",
+      "notice_type": "Combined Synopsis/Solicitation (updated)",
+      "classification": "cannot_assess",
+      "reason": "Autonomous cleaning robot is a plausible in-scope candidate, but no buyer-original specification was inspected. Cannot score presence or absence of data/logging/safety clauses.",
+      "lead_sources": [
+        "https://sam.directory/opportunities/7910-autonomous-scrubber-36c25725q0821",
+        "https://govtribe.com/file/government-file/36c25725q0821-s02-36c25725q0821-dot-pdf"
+      ],
+      "included_in_scorable_denominator": false
+    },
+    {
+      "ID": "36C10G26Q0002",
+      "notice_id": "768708cade0c4fe2a0f68149a1d8e134",
+      "buyer": "Department of Veterans Affairs, Strategic Acquisition Center Fredericksburg",
+      "date": "2025-10-01",
+      "date_note": "Candidate metadata from third-party notice mirror; original page unreadable.",
+      "title": "7910--NX EQ Autonomous Floor Scrubber (VA-26-00008377)",
+      "URL": "https://sam.gov/workspace/contract/opp/768708cade0c4fe2a0f68149a1d8e134/view",
+      "notice_type": "Sources sought",
+      "classification": "cannot_assess",
+      "reason": "Autonomous scrubber candidate, but a sources-sought planning notice is not an eligible issued RFP. Both source access and notice-type eligibility prevent scoring. Mirror mentions people detection and safety standards; this is not accepted as an original-source clause finding.",
+      "lead_sources": [
+        "https://sam.directory/opportunities/7910-nx-eq-autonomous-floor-scrubber-va-26-00008377-36c10g26q0002"
+      ],
+      "included_in_scorable_denominator": false
+    },
+    {
+      "ID": "SP451024Q1035",
+      "notice_id": "f73c65668a864ea3b751b4efc6677e13",
+      "buyer": "Defense Logistics Agency, DLA Disposition Services - EBS",
+      "date": "2024-08-12",
+      "date_note": "Original publication date in an official SAM search-index excerpt; updated notice 2024-09-03. The excerpt was used as metadata only, not as inspected specification text.",
+      "title": "Autonomous Mobile Robot (AMR) Pallet Mover with Scale",
+      "URL": "https://sam.gov/opp/f73c65668a864ea3b751b4efc6677e13/view",
+      "notice_type": "Combined Synopsis/Solicitation (updated)",
+      "classification": "cannot_assess",
+      "reason": "Industrial AMR candidate; operation around people and data/logging requirements require the unread specification. A third-party award lead concerns hardware, not verified payment for independent data collection or calibration.",
+      "lead_sources": [
+        "https://govtribe.com/opportunity/federal-contract-opportunity/autonomous-mobile-robot-amr-pallet-mover-with-scale-sp451024q1035"
+      ],
+      "included_in_scorable_denominator": false
+    },
+    {
+      "ID": "36C26227Q0172",
+      "notice_id": "ad5cf880f7944ace943a49b6784a60fc",
+      "buyer": "Department of Veterans Affairs, Network Contracting Office 22; Long Beach, California",
+      "date": "2026-12-04",
+      "date_note": "Latest notice identified from third-party mirror of SAM API data; earlier notice ID 497af5f6d8e74fec85dc2c463fea89f1 was also identified. Original document content not inspected.",
+      "title": "6515--Autonomous Healthcare Delivery Robot",
+      "URL": "https://sam.gov/opp/ad5cf880f7944ace943a49b6784a60fc/view",
+      "notice_type": "Combined Synopsis/Solicitation",
+      "classification": "cannot_assess",
+      "reason": "Healthcare delivery robot is a plausible in-scope candidate. The operative B.2/B.3 specification is in an inaccessible attachment; do not infer its requirements from title or mirror summary.",
+      "lead_sources": [
+        "https://www.lightrfp.com/marketplace/bid/ad5cf880f7944ace943a49b6784a60fc/autonomous-healthcare-delivery-robot",
+        "https://www.lightrfp.com/marketplace/bid/497af5f6d8e74fec85dc2c463fea89f1/autonomous-healthcare-delivery-robot"
+      ],
+      "included_in_scorable_denominator": false
+    },
+    {
+      "ID": "75N95024Q00554",
+      "notice_id": "292e16e093da497b9be6ac902eb3b0d3",
+      "buyer": "National Institutes of Health, NIDA contracting office, for National Center for Advancing Translational Sciences Automation Group",
+      "date": "2024-08-27",
+      "date_note": "Metadata from official SAM search-index excerpt; original page unreadable.",
+      "title": "Service/maintenance agreement for the Biosero Mobile Robot & Green Button Go Software for the Automation Group at NCATS",
+      "URL": "https://sam.gov/workspace/contract/opp/292e16e093da497b9be6ac902eb3b0d3/view",
+      "notice_type": "Combined Synopsis/Solicitation, noncompetitive notice of intent",
+      "classification": "cannot_assess",
+      "reason": "Laboratory mobile-robot support candidate. Human proximity and exact maintenance/logging/data obligations cannot be verified without original specification. A service contract title does not establish outsourced safety-data capture payment.",
+      "lead_sources": [
+        "https://govtribe.com/file/government-file/attachment-1-statement-of-work-dot-pdf-1258"
+      ],
+      "included_in_scorable_denominator": false
+    }
+  ],
+  "method": "Purposive discovery of public mobile/service/collaborative robotics procurement leads, 2024 through 5 December 2026. No complete specifications were inspected. This is an access audit, not a prevalence baseline."
+}

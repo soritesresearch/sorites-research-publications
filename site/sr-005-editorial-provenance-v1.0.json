@@ -1,0 +1,43 @@
+{
+  "publication_id": "SR-005",
+  "public_version": "1.0",
+  "publication_date": "2026-12-06",
+  "approved_editorial_version": "0.6",
+  "private_draft_hashes": [
+    {
+      "editorial_version": "0.1",
+      "sha256": "eae32b01abd496cdd5c3867b1b7fb2b93112f89b91193905532514ac0ce38554"
+    },
+    {
+      "editorial_version": "0.2",
+      "sha256": "fa0cc433663a642138cc7fc54f5752741df528da946dabe83e6a0c2281eae5ef"
+    },
+    {
+      "editorial_version": "0.3",
+      "sha256": "5f8b0e9b488a7a5361ba77b8bda29ee814a90a56cab22e99b0ca3a2a10a47fc4"
+    },
+    {
+      "editorial_version": "0.4",
+      "sha256": "ba4f777e0a86e41dcbb4781338a43ca71893b7bb7f001d0f7ab6b6b4375bec6e"
+    },
+    {
+      "editorial_version": "0.5",
+      "sha256": "019890d976f779fb674c78c9e9ece43e6f11498b8d9998e3ca32db04cfad43cb"
+    },
+    {
+      "editorial_version": "0.6",
+      "sha256": "d3fdbcc21e28902aa07d7d3b3509d159246411e5157c23d2128fe4030b45dbcc"
+    }
+  ],
+  "history_status": "Private editing history, not earlier public forecast performance. Private drafts and operational research notes are retained outside the public site.",
+  "publication_changes": [
+    "Standard Sorites article shell and public metadata",
+    "Current author-confirmed disclosure dated 5 December 2026",
+    "Private drafting instructions removed",
+    "Forecast headings use public Recorded labels",
+    "Public source, forecast ledger, audit, manifest and record links"
+  ],
+  "forecast_preservation": "OA1 15%, OA2 10%; events, exclusions, source requirements, nominal observation window and deadline, Brier scores, and paired interpretation retained from approved draft 0.6.",
+  "chronology_rule": "The nominal observation window remains as recorded in private drafts. A disclosure preceding the first public release is baseline evidence and cannot be represented as a prospective public-forecast hit. Exact release timestamps are recorded separately.",
+  "author_disclosure_confirmation": "No relevant holdings or trading, financial interests, company contacts, compensation or specific overlap involving GXO, AMD, Apptronik or Zindi connected with the piece, beyond Archive Signal general data business, confirmed by the author on 5 December 2026."
+}
