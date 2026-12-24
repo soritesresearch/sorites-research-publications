@@ -1,0 +1,107 @@
+{
+  "publication": "Reppo dated presentation update",
+  "version": "1.1",
+  "update_date": "2026-12-23",
+  "timezone": "America/Vancouver",
+  "previous_repository_commit": "76380a8e5ffc9b3c18902e575c12a1c4037d3772",
+  "previous_production_deployment": "5ded0938-f760-4a7c-846f-ceac8b86fadd",
+  "scope": [
+    "disclosure moved before forecast",
+    "75% explicitly labelled author judgment"
+  ],
+  "forecast_json_path": "reppo-forecast-2026-12-23.json",
+  "unchanged_forecast_sha256": "7ae16188e3c8b96afc2fc632578c81a6a86357ef24e03e480ee6b1a189f761ab",
+  "probability_unchanged": 0.75,
+  "brier_unchanged": {
+    "hit": 0.0625,
+    "miss": 0.5625
+  },
+  "original_renderings": [
+    {
+      "original_canonical_path": "notes/reppo-call-2026-12-23.html",
+      "original_sha256": "cff5b95399379fd802498088aa7803d2ea985e77044cc35b26396a2d468fa641",
+      "archived_rendering_path": "notes/reppo-call-2026-12-23-v1-0.html",
+      "original_source_path": "notes/reppo-call-2026-12-23.md",
+      "original_source_sha256": "94cc36f8e662c8464eef1b0b07486a7a2fff7325523be87eea99ad6002f54136",
+      "current_source_path": "notes/reppo-call-2026-12-23-v1-1.md",
+      "current_source_sha256": "8719fb3535b75fb661da93efeb15550c8989f50dfae993447c72dc2d091f4d2d"
+    },
+    {
+      "original_canonical_path": "notes/reppo-answer-key-evidence-2026-12-23.html",
+      "original_sha256": "d61f68a6d0ac172078ebb1a3452099c07d95234eb673ffea869a55945b4edca7",
+      "archived_rendering_path": "notes/reppo-answer-key-evidence-2026-12-23-v1-0.html",
+      "original_source_path": "notes/reppo-answer-key-evidence-2026-12-23.md",
+      "original_source_sha256": "17daf10a442f3389ca0599f7b99610d647995ae2d6c05558eae0149237c0692a",
+      "current_source_path": "notes/reppo-answer-key-evidence-2026-12-23-v1-1.md",
+      "current_source_sha256": "75efbb9679629e0a90197e08fa0726daa9e18b10c0e4e2e60cf9085da97e70c1"
+    },
+    {
+      "original_canonical_path": "notes/reppo-forecast-and-tests-2026-12-23.html",
+      "original_sha256": "54fbb352623e5b96e6bc07d779276b4fd4def8f38fea2a8bfa3f28b4c50c60af",
+      "archived_rendering_path": "notes/reppo-forecast-and-tests-2026-12-23-v1-0.html",
+      "original_source_path": "notes/reppo-forecast-and-tests-2026-12-23.md",
+      "original_source_sha256": "00dec5024655d990acff58d57a37f035374f41e96c59a57f86f477da12d95958",
+      "current_source_path": "notes/reppo-forecast-and-tests-2026-12-23-v1-1.md",
+      "current_source_sha256": "1c373ccff412d6d85016b3822a9fcc3d8f67bbb8c88a8cf722e5a11dec645223"
+    }
+  ],
+  "original_hash_index_snapshot": "reppo-original-hashes-2026-12-23.txt",
+  "files": [
+    {
+      "path": "REPPO-PRESENTATION-UPDATE-2026-12-23.md",
+      "bytes": 4595,
+      "sha256": "c7d8fd60eebf323dadb8e38a3316a937dd4868d4356c26a04733c074b943f3cc"
+    },
+    {
+      "path": "notes/reppo-answer-key-evidence-2026-12-23-v1-0.html",
+      "bytes": 15219,
+      "sha256": "d61f68a6d0ac172078ebb1a3452099c07d95234eb673ffea869a55945b4edca7"
+    },
+    {
+      "path": "notes/reppo-answer-key-evidence-2026-12-23-v1-1.md",
+      "bytes": 11562,
+      "sha256": "75efbb9679629e0a90197e08fa0726daa9e18b10c0e4e2e60cf9085da97e70c1"
+    },
+    {
+      "path": "notes/reppo-answer-key-evidence-2026-12-23.html",
+      "bytes": 16465,
+      "sha256": "019faa1b66335fc6f4a2a8709e683292de130bc815928826b8720a0fa079e871"
+    },
+    {
+      "path": "notes/reppo-call-2026-12-23-v1-0.html",
+      "bytes": 6985,
+      "sha256": "cff5b95399379fd802498088aa7803d2ea985e77044cc35b26396a2d468fa641"
+    },
+    {
+      "path": "notes/reppo-call-2026-12-23-v1-1.md",
+      "bytes": 4231,
+      "sha256": "8719fb3535b75fb661da93efeb15550c8989f50dfae993447c72dc2d091f4d2d"
+    },
+    {
+      "path": "notes/reppo-call-2026-12-23.html",
+      "bytes": 8230,
+      "sha256": "600f85d46452998afe754cfe678663a8104df44bbf6b23c66aff2ac39d58914e"
+    },
+    {
+      "path": "notes/reppo-forecast-and-tests-2026-12-23-v1-0.html",
+      "bytes": 12292,
+      "sha256": "54fbb352623e5b96e6bc07d779276b4fd4def8f38fea2a8bfa3f28b4c50c60af"
+    },
+    {
+      "path": "notes/reppo-forecast-and-tests-2026-12-23-v1-1.md",
+      "bytes": 8966,
+      "sha256": "1c373ccff412d6d85016b3822a9fcc3d8f67bbb8c88a8cf722e5a11dec645223"
+    },
+    {
+      "path": "notes/reppo-forecast-and-tests-2026-12-23.html",
+      "bytes": 13536,
+      "sha256": "1a3fc7b947009191957373b5d487b80a47b8724d5c8e4fbca7c0150f047ba880"
+    },
+    {
+      "path": "reppo-original-hashes-2026-12-23.txt",
+      "bytes": 4942,
+      "sha256": "655ceb3e716da8df7f6d1ced771e014b29554b00a18a570c37866dc46f1e9164"
+    }
+  ],
+  "self_hash_policy": "Manifest hash is in living HASHES.txt; it does not hash itself."
+}
