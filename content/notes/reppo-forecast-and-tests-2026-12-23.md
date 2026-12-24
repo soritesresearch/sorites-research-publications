@@ -12,12 +12,22 @@
   "position": "No REPPO held as confirmed by the author on December 23, 2026.",
   "tradingHistory": "Earlier private views are described in the companion; no executed trade or realised return is claimed.",
   "companyContact": "Ownership discussions; test access being given; no compensation; possible future Archive Signal business; introductions to potential token buyers offered. No completed test result claimed.",
-  "corrections": []
+  "corrections": [
+    {
+      "date": "2026-12-23",
+      "text": "Presentation update (v1.1): moved the existing commercial disclosure before the forecast and added a probability-basis clarification. The original forecast, deadline, 75% probability, scoring rules and three March evidence tests are unchanged."
+    }
+  ],
+  "version": "1.1"
 }
 ---
 # Reppo: forecast and March evidence tests
 
 **Drew Clement · Sorites Research · December 23, 2026 · America/Vancouver**
+
+**Disclosure:** I hold no REPPO and receive no compensation from Reppo. Archive Signal is being given test access. I have discussed possible future business with ownership and offered introductions to potential token buyers. Archive Signal could benefit from a future relationship. No completed test result is claimed. The November 17 material is contemporaneous author email notes/follow-up, not a call transcript.
+
+**Probability basis — presentation update, December 23, 2026:** The 75% is Drew Clement’s judgment; no published empirical base-rate model is offered as its derivation. This clarification does not change the forecast, deadline, probability or scoring rules.
 
 **Forecast:** REPPO reaches at least **US$100 million in circulating market capitalisation by June 23, 2027**. **Probability: 75%.** The deadline is June 23, 2027, 23:59:59 America/Vancouver (June 24, 06:59:59 UTC). It is six calendar months from the December 23 statement and is not reset by a later publication date.
 
@@ -58,8 +68,6 @@ Operative terms or reconciled flows showing that the claimed route bypasses REPP
 Private documents can qualify only after actual inspection. Publish a nonconfidential author-review attestation identifying reviewer/role, date, scope, periods, filters and decision, with releasable counts or results. It is not an independent audit. A team's unreviewed assurance cannot be described as verified evidence. Confidential documents are not published without permission.
 
 The revenue reference was observed on **December 23, 21:20:08–21:20:09 PST / December 24, 05:20:08–05:20:09 UTC**. The project dashboard reported **$59,931.65 cumulative Eval revenue** and a **$629,000 annualized run rate**. Its footer said “Updated Dec 24, 4:55 AM” without a timezone. The observation window, source caption and unreconciled underlying revenue time are distinct. These are project-reported figures, not audited receipts. Token-fee USD totals repriced at today's REPPO price do not establish historical dollar-sales growth. [Dashboard](https://www.reppostats.com/nodes), [fee definitions](https://docs.reppo.ai/api/stats)
-
-**Disclosure:** I hold no REPPO and receive no compensation from Reppo. Archive Signal is being given test access. I have discussed possible future business with ownership and offered introductions to potential token buyers. Archive Signal could benefit from a future relationship. No completed test result is claimed. The November 17 material is contemporaneous author email notes/follow-up, not a call transcript.
 
 A market-cap hit cannot rescue a failed or unproven commercial gate. Retiring the thesis cannot remove a forecast miss. The original 75%, US$100 million circulating-cap target and June 23 deadline remain scored.
 

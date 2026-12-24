@@ -12,12 +12,22 @@
   "position": "No REPPO held as confirmed by the author on December 23, 2026.",
   "tradingHistory": "Earlier private views are described in the companion; no executed trade or realised return is claimed.",
   "companyContact": "Ownership discussions; test access being given; no compensation; possible future Archive Signal business; introductions to potential token buyers offered. No completed test result claimed.",
-  "corrections": []
+  "corrections": [
+    {
+      "date": "2026-12-23",
+      "text": "Presentation update (v1.1): moved the existing commercial disclosure before the forecast and added a probability-basis clarification. The original forecast, deadline, 75% probability, scoring rules and three March evidence tests are unchanged."
+    }
+  ],
+  "version": "1.1"
 }
 ---
 # Reppo and the Price of an Answer Key
 
 **Drew Clement · Sorites Research · Evidence companion · December 23, 2026, America/Vancouver**
+
+**Disclosure:** I hold no REPPO and receive no compensation from Reppo. Archive Signal is being given access for test runs. I have spoken with ownership, discussed possible future business and offered introductions to potential token buyers. Archive Signal could benefit from a future commercial relationship. No completed test or demonstrated customer result is claimed here.
+
+**Probability basis — presentation update, December 23, 2026:** The 75% is Drew Clement’s judgment; no published empirical base-rate model is offered as its derivation. This clarification does not change the forecast, deadline, probability or scoring rules.
 
 **My forecast: REPPO reaches at least US$100 million in circulating market capitalisation by June 23, 2027.** **Probability: 75%.** Its Brier score is **0.0625 for a hit and 0.5625 for a miss**. The market forecast remains in the record if subsequent evidence changes the commercial argument.
 
@@ -59,8 +69,6 @@ My bullish view is that evaluation becomes a frequent purchase as more AI work r
 Three fixed commercial checkpoints fall on **March 31, 2027**: useful evaluation against known outcomes and a low-cost alternative; growing customer-funded repeat demand; and traceable, repeatable product-to-REPPO accrual. The [forecast and tests](/notes/reppo-forecast-and-tests-2026-12-23) fix their evidence and decision rules. A failed gate retires its bullish premise; an unproven gate suspends using that premise as established support. A market-cap hit cannot rescue either result, and retiring a premise cannot cancel the original market forecast.
 
 That is the call I want dated. Reppo could become an economic layer around the work of checking AI. The answer keys that make checking credible are what connect it to everything else I have been building.
-
-**Disclosure:** I hold no REPPO and receive no compensation from Reppo. Archive Signal is being given access for test runs. I have spoken with ownership, discussed possible future business and offered introductions to potential token buyers. Archive Signal could benefit from a future commercial relationship. No completed test or demonstrated customer result is claimed here.
 
 **Forecast identity:** REPPO, currently identified on Base by contract `0xff8104251e7761163fac3211ef5583fb3f8583d6`. Target: US$100 million circulating market cap, using circulation at the observation date; FDV cannot satisfy it. Deadline: June 23, 2027, 23:59:59 America/Vancouver. A hit requires at least one qualifying UTC daily market-cap observation in the CoinGecko historical series by that deadline. A verified official REPPO successor can qualify under the accompanying continuity rule; EVAL cannot. The [short dated call](/notes/reppo-call-2026-12-23) is the primary statement. The [forecast record](/reppo-forecast-2026-12-23.json) preserves the 75% probability, deadline and scoring rules, with first public timestamps recorded separately. [Token identification](https://www.reppostats.com/token)
 
