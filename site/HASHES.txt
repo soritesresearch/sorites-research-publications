@@ -21,3 +21,16 @@ d3e7773074ac4c5d137cd342b20282eeb43ff361ea7789449c33f6a710f803cf  physical-ai-pr
 e976af0f01284ebc327f9e7e0c4ef5c9ff8eae81f65eeeaa5abaa652958aa955  assets/styles-sr005-v10.css
 1f52dc6af202b7811b691326547c920ed463934631ae32ce0da22ac1c2ebe397  sr-005-v1.0-manifest.json
 22451fe96b0b89eb87caeea02cf2d5c2d2ddecda2558c2d44d6a6c58ad1059ea  SR-005-PUBLICATION-RECORD.md
+367d3a9bf580888252dd47f3362044238232a2410bf8a0cd00beedda2ced87c9  SR-006-PUBLICATION-RECORD.md
+63bce4f2c5f05f10a9570f00a5b538b5831386ea2d56c96d7dca8a91eef768f5  assets/styles-sr006-v10.css
+fc4693b1db689aee5400679b0573294c8215e793731a93a9dc1572d816bc25fc  sr-006-baseline-v1.0.md
+b002807b82cc068d249af8ef20f5a108bbde8c51d505da479fb27b67563cfde2  sr-006-forecast-ledger-v1.0.json
+8eaa3c6c2dcbdcf7f8f7a2bce26eb2c4b5b28e4cd45e3dc0232ea59200b7626e  sr-006-forecast-v1.0.md
+821f4c2bbf6f420818d264c0ba9e4bb297860a40b18881bee5d5cf89bc58cc56  sr-006-v1.0-manifest.json
+09fa44f39696bc36d367d4e649d9ba56251fcdf9f5cebcd7d2828e0ba80214d7  sr-006-v1.0.md
+9ec6b21e550ab30b30e272a05cd4bf1799512c108ed2944e541de43d2f4de87e  the-player-is-the-training-set-baseline-v1-0.html
+2f35263c8c9f121be8c9fd86211954c783144fb133b1571cb37a48ab50a513fd  the-player-is-the-training-set-baseline.html
+323df8c7295f1fd650f31dcb265edebc8895e58f4eed81d2a77f3c9a5eb3ba0a  the-player-is-the-training-set-forecast-v1-0.html
+3f1495eefa8eca8cf91ca4cd0658edbce91f9a1e675887f0146ea5a8f2c2f254  the-player-is-the-training-set-forecast.html
+87ff653d8312ed75807cf314bbeb429e9fa8159306ebdf0f0a5a20f55e242ec7  the-player-is-the-training-set-v1-0.html
+4c1ef9c33004cb21de187955733e6f37244ce794ebd91c5f51b45f9fda13df39  the-player-is-the-training-set.html
