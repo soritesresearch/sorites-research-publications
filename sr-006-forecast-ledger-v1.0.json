@@ -1,0 +1,45 @@
+{
+  "publication_id": "SR-006",
+  "version": "1.0",
+  "first_public_release_date": "2026-12-23",
+  "timezone": "America/Vancouver",
+  "source_cutoff": "2026-11-28",
+  "local_forecast_recorded_utc": "2026-11-28T15:22:13Z",
+  "local_forecast_recorded_vancouver": "2026-11-28T07:22:13-08:00",
+  "baseline_frozen_utc": "2026-11-28T15:22:13Z",
+  "probability": 0.6,
+  "event": "At least one of the fixed twenty coverage groups first publicly discloses a new qualifying commercial supply programme for contextual human-player records to independent external AI developers, by the deadline, under the recorded named-buyer or published-terms conditions",
+  "deadline_vancouver": "2027-12-31T23:59:59-08:00",
+  "deadline_utc": "2028-01-01T07:59:59Z",
+  "original_local_outcome_status": "OPEN",
+  "record_status": "First public edition of a forecast recorded locally on November 28. The local record was not public or independently timestamped then.",
+  "chronology_rule": "The original local event definition and nominal observation window remain unchanged. Any qualifying disclosure preceding first public release is labelled prepublication evidence and cannot be represented as a prospective public-forecast hit. Exact repository, release and deployment timestamps are separate service records.",
+  "event_definitions_source": "sr-006-forecast-v1.0.md",
+  "baseline_source": "sr-006-baseline-v1.0.md",
+  "scoring": {
+    "formula": "(0.60 - outcome)^2",
+    "hit": 0.16,
+    "miss": 0.36,
+    "interpretation": "One outcome contributes one score; calibration needs a series of forecasts."
+  },
+  "prepublication_check": {
+    "checked_date": "2026-12-23",
+    "scope": "Four targeted public searches and primary-source follow-ups for disclosures from November 28 through December 23; not an exhaustive audit of all twenty groups or subsidiaries.",
+    "finding": "No qualifying disclosure established in the bounded check; not a claim that none exists.",
+    "observations": [
+      {
+        "name": "Roblox RoPlay research paper",
+        "first_submitted_utc": "2026-12-17T17:15:56Z",
+        "source": "https://arxiv.org/abs/2612.29176",
+        "full_text": "https://arxiv.org/html/2612.29176v2",
+        "classification": "Post-freeze, prepublication research evidence. Not a qualifying forecast hit on inspected evidence.",
+        "reason": "The paper describes internal Roblox human-gameplay research. It does not establish the required independent paid buyer, operating external commercial supply terms or stated participant-permission mechanism."
+      }
+    ]
+  },
+  "approved_source_hashes": {
+    "sr-006-v1.0.md": "09fa44f39696bc36d367d4e649d9ba56251fcdf9f5cebcd7d2828e0ba80214d7",
+    "sr-006-forecast-v1.0.md": "8eaa3c6c2dcbdcf7f8f7a2bce26eb2c4b5b28e4cd45e3dc0232ea59200b7626e",
+    "sr-006-baseline-v1.0.md": "fc4693b1db689aee5400679b0573294c8215e793731a93a9dc1572d816bc25fc"
+  }
+}
