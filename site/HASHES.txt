@@ -34,3 +34,7 @@ b002807b82cc068d249af8ef20f5a108bbde8c51d505da479fb27b67563cfde2  sr-006-forecas
 3f1495eefa8eca8cf91ca4cd0658edbce91f9a1e675887f0146ea5a8f2c2f254  the-player-is-the-training-set-forecast.html
 87ff653d8312ed75807cf314bbeb429e9fa8159306ebdf0f0a5a20f55e242ec7  the-player-is-the-training-set-v1-0.html
 4c1ef9c33004cb21de187955733e6f37244ce794ebd91c5f51b45f9fda13df39  the-player-is-the-training-set.html
+30445cf8d4f0acb5d1c3a53e954269477e3294a736742e59044926fad478d14d  SR-006-ADDENDUM-2026-12-23-PUBLICATION-RECORD.md
+83fc9655b35e194b03c7230707afd06752aecef7e9e661083b8f9c16835a6808  sr-006-scorecard-addendum-2026-12-23-manifest.json
+f6105c5f50480dc5b910cd6e7895edbe95ef6510f7ca05f779cd61ab3503177e  sr-006-scorecard-disposition-addendum-2026-12-23.md
+a9b5dad97f14c625caee57c0a4f862531380e2111d85b90fb980ad41d5e1154f  the-player-is-the-training-set-scorecard-addendum-2026-12-23.html

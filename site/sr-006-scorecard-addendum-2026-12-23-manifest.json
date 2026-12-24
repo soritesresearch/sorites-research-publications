@@ -1,0 +1,30 @@
+{
+  "publication_id": "SR-006",
+  "record_type": "scorecard-disposition-addendum",
+  "publication_date": "2026-12-23",
+  "timezone": "America/Vancouver",
+  "previous_commit": "9908e3fa7ade387f8296750745e3f0022a4fd714",
+  "previous_production_deployment": "fdb44e87-f16e-4fbf-a9ed-b4bc45b22091",
+  "canonical_url": "https://soritesresearch.com/the-player-is-the-training-set-scorecard-addendum-2026-12-23",
+  "approved_source_rule": "Only the review preamble and separator removed; approved title and public body preserved.",
+  "original_v1_0_assets_unchanged": true,
+  "active_probability_unchanged": 0.6,
+  "files": [
+    {
+      "path": "SR-006-ADDENDUM-2026-12-23-PUBLICATION-RECORD.md",
+      "bytes": 2412,
+      "sha256": "30445cf8d4f0acb5d1c3a53e954269477e3294a736742e59044926fad478d14d"
+    },
+    {
+      "path": "sr-006-scorecard-disposition-addendum-2026-12-23.md",
+      "bytes": 3218,
+      "sha256": "f6105c5f50480dc5b910cd6e7895edbe95ef6510f7ca05f779cd61ab3503177e"
+    },
+    {
+      "path": "the-player-is-the-training-set-scorecard-addendum-2026-12-23.html",
+      "bytes": 7281,
+      "sha256": "a9b5dad97f14c625caee57c0a4f862531380e2111d85b90fb980ad41d5e1154f"
+    }
+  ],
+  "self_hash_policy": "The manifest hash is in HASHES.txt; the manifest does not hash itself."
+}
