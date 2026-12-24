@@ -1,0 +1,53 @@
+{
+  "publication": "Reppo: the dated call",
+  "publication_date": "2026-12-23",
+  "timezone": "America/Vancouver",
+  "previous_repository_commit": "7fc158739410af85eac43c1e4e410b2a0ee5dfff",
+  "previous_production_deployment": "de4ff14e-b5bf-4208-b5b2-49d8ffd41312",
+  "probability": 0.75,
+  "deadline_local": "2027-06-23T23:59:59-07:00",
+  "source_and_chronology": "Notes are first published on December23; earlier private evidence is not public forecast registration.",
+  "files": [
+    {
+      "path": "REPPO-2026-12-23-PUBLICATION-RECORD.md",
+      "bytes": 3811,
+      "sha256": "bd2039fef485d067bbf916bae9ee5d8d8c571e2f52d99782c05a573470e72272"
+    },
+    {
+      "path": "notes/reppo-answer-key-evidence-2026-12-23.html",
+      "bytes": 15219,
+      "sha256": "d61f68a6d0ac172078ebb1a3452099c07d95234eb673ffea869a55945b4edca7"
+    },
+    {
+      "path": "notes/reppo-answer-key-evidence-2026-12-23.md",
+      "bytes": 10976,
+      "sha256": "17daf10a442f3389ca0599f7b99610d647995ae2d6c05558eae0149237c0692a"
+    },
+    {
+      "path": "notes/reppo-call-2026-12-23.html",
+      "bytes": 6985,
+      "sha256": "cff5b95399379fd802498088aa7803d2ea985e77044cc35b26396a2d468fa641"
+    },
+    {
+      "path": "notes/reppo-call-2026-12-23.md",
+      "bytes": 3629,
+      "sha256": "94cc36f8e662c8464eef1b0b07486a7a2fff7325523be87eea99ad6002f54136"
+    },
+    {
+      "path": "notes/reppo-forecast-and-tests-2026-12-23.html",
+      "bytes": 12292,
+      "sha256": "54fbb352623e5b96e6bc07d779276b4fd4def8f38fea2a8bfa3f28b4c50c60af"
+    },
+    {
+      "path": "notes/reppo-forecast-and-tests-2026-12-23.md",
+      "bytes": 8380,
+      "sha256": "00dec5024655d990acff58d57a37f035374f41e96c59a57f86f477da12d95958"
+    },
+    {
+      "path": "reppo-forecast-2026-12-23.json",
+      "bytes": 7384,
+      "sha256": "7ae16188e3c8b96afc2fc632578c81a6a86357ef24e03e480ee6b1a189f761ab"
+    }
+  ],
+  "self_hash_policy": "The manifest hash is in HASHES.txt; the manifest does not hash itself."
+}
